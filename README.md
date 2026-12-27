@@ -1,10 +1,12 @@
 # iOS 6 for Diri
 
-A skin for [Diri](https://github.com/cristicretu/diri) that looks like Messages on a 2012 iPad: glossy silver bars, a white list with blue selection, and blue bubbles on blue-gray.
+A skin for [Diri](https://github.com/cristicretu/diri) that looks like Messages on a 2012 iPad: linen behind glossy balloons, silver bars, a ruled list with blue selection, ON and OFF switches, and blue glass alerts.
 
 ![Diri with the iOS 6 skin](preview.png)
 
 ## Install
+
+This needs a Diri with the iOS 6 materials ([diri#1757](https://github.com/cristicretu/diri/pull/1757)). Older versions refuse it.
 
 ```sh
 diri --plugin add cristicretu/diri-skin-ios6
