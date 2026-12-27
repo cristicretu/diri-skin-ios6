@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "ios-6",
+  "name": "iOS 6",
+  "version": "1.0.0",
+  "description": "The 2012 iPad Messages look: glossy silver bars, a white list with blue selection, and blue bubbles on blue-gray.",
+  "author": "Cristi Cretu",
+  "icon": "viewport-mobile",
+  "skin": "skin.json",
+  "permissions": []
+}
